@@ -1,0 +1,5 @@
+for activation
+-> python -m venv env;
+->env\Scripts\activate.bat
+for deactivation
+-> deactivate
